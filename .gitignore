@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+client/.env
+client/.env.*
+
+# Embedded PostgreSQL runtime data
+.pglite-data/
+.pglite-qa/
+server/.pglite-data/
+server/.pglite-qa/
+
+# Build & test artifacts
+dist/
+client/dist/
+coverage/
+*.log
+npm-debug.log*
+
+# Archives & OS files
+*.zip
+.DS_Store
+Thumbs.db
